@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OnlineChat.Server\OnlineChat.Server.csproj" />
+  <Project Path="OnlineChat.vcxproj" Id="1ca1f364-6c5d-4dbf-830a-7a9f470f0f9c" />
+  <Project Path="OnlineChat.Server.Tests/OnlineChat.Server.Tests.csproj" />
+</Solution>
